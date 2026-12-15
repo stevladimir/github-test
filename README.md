@@ -7,3 +7,5 @@ Dummy repo to test GitHub behavior
 4. Commit to `bar` branch after PR is created
 5. First commit to `baz` branch
 6. Second commit to `baz` branch
+7. First commit to `qux` branch
+8. Second commit to `qux` branch
