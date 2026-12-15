@@ -5,3 +5,5 @@ Dummy repo to test GitHub behavior
 2. Commit to `foo` branch after PR is created
 3. First commit to `bar` branch
 4. Commit to `bar` branch after PR is created
+5. First commit to `baz` branch
+6. Second commit to `baz` branch
