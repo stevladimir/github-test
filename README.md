@@ -9,3 +9,4 @@ Dummy repo to test GitHub behavior
 6. Second commit to `baz` branch
 7. First commit to `qux` branch
 8. Second commit to `qux` branch
+9. First commit to `wob` branch
